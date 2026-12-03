@@ -45,8 +45,7 @@ Through these experiences, I aim to develop a deeper understanding of autonomous
 - OpenCV
 - Scikit-learn
 - TensorFlow
-- Git and Git## 1. Autonomous Ground Vehicle – APF-Based Obstacle Avoidance and State Estimation
-
+  
 **Ongoing Research Project | Autonomous Robotics | Under the guidance of Dr. S. K. Mishra**
 
 I am currently working on an Autonomous Ground Vehicle (AGV) research project focused on **static obstacle avoidance and autonomous navigation**. The current direction explores the use of the **Artificial Potential Field (APF)** method for navigation and investigates how state-estimation uncertainty can affect the reliability and accuracy of obstacle-avoidance decisions.
