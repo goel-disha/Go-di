@@ -10,7 +10,9 @@ I am a third-year B.Tech student pursuing Electrical and Electronics Engineering
 
 My research interests lie at the intersection of autonomous robotics, computer vision, sensor fusion, reinforcement learning, embedded systems, control systems, and industrial automation.
 
-I enjoy exploring how intelligent algorithms, sensing technologies, and control systems can be integrated to develop autonomous robotic systems and solve real-world engineering problems.
+My current focus is autonomous mobile robotics, particularly AGV navigation, static obstacle avoidance, state estimation, and reliable decision-making under sensor uncertainty. I am working on an AGV research project under the guidance of **Dr. S. K. Mishra**, exploring Artificial Potential Field (APF)-based obstacle avoidance and the role of Kalman-filter-based state estimation in improving navigation reliability.
+
+I am interested in contributing to research and engineering projects involving autonomous navigation, sensor fusion, robot perception, safety-aware planning, and simulation-based validation.
 
 ## My Journey
 
@@ -43,61 +45,47 @@ Through these experiences, I aim to develop a deeper understanding of autonomous
 - OpenCV
 - Scikit-learn
 - TensorFlow
-- Git and GitHub
-- React
-- Backend API Integration
+- Git and Git## 1. Autonomous Ground Vehicle – APF-Based Obstacle Avoidance and State Estimation
 
-### Industrial Automation
-- PLC Programming
-- Mitsubishi GX Works2
-- Ladder Logic
-- HMI Systems
-- VFDs and Servo Drives
-- Industrial Communication
+**Ongoing Research Project | Autonomous Robotics | Under the guidance of Dr. S. K. Mishra**
 
-### Research Interests
-- Autonomous Mobile Robotics
-- Sensor Fusion and Localization
-- Computer Vision
-- Reinforcement Learning
-- SLAM and Robot Navigation
-- Embedded Systems
-- Industrial Robotics
-- Machine Learning
+I am currently working on an Autonomous Ground Vehicle (AGV) research project focused on **static obstacle avoidance and autonomous navigation**. The current direction explores the use of the **Artificial Potential Field (APF)** method for navigation and investigates how state-estimation uncertainty can affect the reliability and accuracy of obstacle-avoidance decisions.
 
----
+A key part of the planned work is to evaluate different Kalman-filtering approaches for estimating the robot's state from noisy sensor measurements, and to study how the quality of state estimation influences downstream navigation performance. The broader objective is to improve navigation reliability while analysing and minimising a suitable navigation cost function.
 
-# My Projects
+### Current focus
 
-## 1. Autonomous Ground Vehicle – Sensor Fusion and Autonomous Navigation
+- Studying and implementing APF-based static obstacle avoidance for an AGV.
+- Understanding attractive and repulsive potential fields and their effect on the robot's trajectory.
+- Investigating APF limitations such as local minima, oscillations, and behaviour in constrained environments.
+- Exploring Kalman-filter-based state estimation to handle noisy robot and sensor measurements.
+- Planning a comparative evaluation of relevant filtering approaches, such as KF, EKF, and UKF, based on the system model and available measurements.
+- Studying how estimation accuracy and uncertainty affect obstacle avoidance and navigation performance.
+- Defining and evaluating suitable performance measures and a navigation cost function.
 
-**Research Project | Autonomous Robotics**
+### Planned evaluation
 
-Autonomous ground vehicles must continuously perceive their surroundings and estimate their motion to navigate safely through unfamiliar environments. However, measurements from individual sensors are often affected by noise, uncertainty, and environmental conditions.
+The comparison is intended to examine metrics such as:
 
-This project focuses on exploring sensor-based navigation and obstacle avoidance for an Autonomous Ground Vehicle (AGV) using a simulation-based robotics framework.
+- State-estimation error and consistency.
+- Goal-reaching performance and path length.
+- Minimum obstacle clearance and collision occurrences.
+- Trajectory smoothness and control effort.
+- Navigation cost and computational requirements.
 
-The development environment uses **ROS 2** for robot software integration and **Gazebo** for modelling and testing the robotic system in a simulated environment.
+The project is ongoing. The filtering comparison, experimental evaluation, and final results are planned work; no comparative performance claims are made at this stage. Subject to the outcomes and research guidance, the work is intended to be developed towards a conference-paper submission.
 
-My work and exploration involve:
+**Technologies and tools:** ROS 2, Gazebo, Python, autonomous navigation, APF, Kalman filtering, sensor fusion.
 
-- Setting up and working with an autonomous ground vehicle simulation using ROS 2 and Gazebo.
-- Exploring LiDAR-based obstacle detection and environmental awareness.
-- Studying IMU measurements for understanding vehicle motion and orientation.
-- Investigating sensor fusion approaches to combine complementary sensor information.
-- Exploring Kalman filtering for estimating the robot's state from noisy measurements.
-- Studying fuzzy logic-based approaches for navigation and obstacle avoidance.
-- Understanding the interaction between sensing, localization, and motion control in autonomous navigation.
-
-The project has helped me understand the challenges involved in developing reliable autonomous navigation systems and the importance of sensor information in robotic decision-making.
-
-**Technologies:** ROS 2, Gazebo, Python, LiDAR, IMU, Sensor Fusion, Kalman Filtering.
-
-**Research Direction:** Robust localization, multi-sensor perception, and autonomous navigation under uncertain environmental conditions.
+**Research direction:** Uncertainty-aware navigation, reliable state estimation, and safety-conscious obstacle avoidance for autonomous mobile robots.
 
 **Repository:** [AGV – Sensor Fusion and Navigation](https://github.com/goel-disha/AGV)
 
 The AGV repository also includes a separate conceptual reference diagram for lateral vehicle-motion kinematics. It is labelled there as a bicycle-model reference, not as the differential-drive model used in the current AGV simulation.
+
+![Reference diagram of lateral vehicle-motion kinematics](https://raw.githubusercontent.com/goel-disha/AGV/main/docs/references/lateral_vehicle_kinematics.webp)
+
+**Results / Evaluation:** _To be added as experiments are completed._ory also includes a separate conceptual reference diagram for lateral vehicle-motion kinematics. It is labelled there as a bicycle-model reference, not as the differential-drive model used in the current AGV simulation.
 
 ![Reference diagram of lateral vehicle-motion kinematics](https://raw.githubusercontent.com/goel-disha/AGV/main/docs/references/lateral_vehicle_kinematics.webp)
 
@@ -356,15 +344,18 @@ This internship strengthened my understanding of industrial control systems and 
 
 # Research Interests
 
-I am particularly interested in research opportunities involving:
+My current and developing research interests include:
 
-- Autonomous mobile robots and aerial robotics.
-- Robot perception and computer vision.
-- Sensor fusion and visual-inertial navigation.
-- Reinforcement learning for robotics.
-- Embedded intelligence and edge AI.
-- SLAM and autonomous navigation.
-- Industrial robotics and intelligent automation.
+- **Autonomous mobile robotics:** path planning, obstacle avoidance, and navigation.
+- **State estimation and sensor fusion:** KF, EKF, UKF, localisation, and uncertainty estimation.
+- **Reliable and safety-aware autonomy:** navigation under uncertainty, collision checking, and verifiable planning.
+- **Robot perception and world representation:** computer vision, LiDAR-based perception, and occupancy grids.
+- **Multi-agent robotics:** cooperative perception, coordination, and multi-robot navigation.
+- **Simulation and sim-to-real transfer:** ROS 2, Gazebo, and robust evaluation under non-ideal conditions.
+- **Learning-based robotics:** reinforcement learning and intelligent control.
+- **Industrial robotics and automation:** embedded systems, PLCs, and intelligent manufacturing.
+
+I am particularly interested in research projects where I can contribute to algorithm implementation, ROS 2 integration, simulation, experimentation, and performance evaluation.
 
 ---
 
