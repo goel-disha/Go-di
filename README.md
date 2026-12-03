@@ -87,8 +87,6 @@ The AGV repository also includes a separate conceptual reference diagram for lat
 
 **Results / Evaluation:** _To be added as experiments are completed._ory also includes a separate conceptual reference diagram for lateral vehicle-motion kinematics. It is labelled there as a bicycle-model reference, not as the differential-drive model used in the current AGV simulation.
 
-![Reference diagram of lateral vehicle-motion kinematics](https://raw.githubusercontent.com/goel-disha/AGV/main/docs/references/lateral_vehicle_kinematics.webp)
-
 **Results / Evaluation:** _To be added._
 
 ---
@@ -134,8 +132,6 @@ Alongside the simulation work, I explored a funnel-shaped landing-guide concept 
 - [Short clip 02](https://github.com/goel-disha/px4_drone_simulation/blob/main/media/videos/landing_demo_02.mp4)
 - [Longer simulation / camera-view clip](https://github.com/goel-disha/px4_drone_simulation/blob/main/media/videos/landing_simulation_view.mp4)
 
-**Results / Evaluation:** _To be added._
-
 ---
 
 ## 3. Q-Learning-Based Robotic Line Following
@@ -167,53 +163,6 @@ The project helped me understand how reinforcement learning can be applied to ro
 **Research Direction:** Learning-based control and reinforcement learning for autonomous robotic systems.
 
 **Repository:** [Q-Learning Model](https://github.com/goel-disha/eyantra_rl_model)
-
-**Results / Evaluation:** _To be added._
-
----
-
-## 4. Hola The Explorer – e-Yantra Robotics Sprint
-
-**Robotics | Computer Vision | Autonomous Navigation**
-
-Hola The Explorer is a robotics project involving perception and autonomous navigation tasks. The project focuses on enabling robots to interpret their environment, identify relevant regions, and execute navigation tasks through programmed control algorithms.
-
-I have been working on image-processing and multi-robot navigation tasks as part of this project.
-
-### Task 1A – Trapezoid Detection
-
-The objective was to detect three coloured trapezoidal regions in an arena image and generate a binary mask highlighting their outlines.
-
-My implementation involved:
-
-- Processing arena images using OpenCV.
-- Identifying cyan, green, and orange trapezoidal regions.
-- Extracting the relevant shapes from the image.
-- Generating a binary image of resolution **1280 × 720** with the detected trapezoid outlines represented in white.
-
-### Task 2A – Multi-Robot Navigation
-
-The objective is to move three robots, r1, r2, and r3, simultaneously from their respective initial positions to their goal positions while maintaining their starting heading.
-
-The task involves:
-
-- Understanding robot odometry and coordinate frames.
-- Converting global position information into robot-centric motion commands.
-- Implementing coordinate transformations.
-- Developing a Go-To-Point controller using PID-based control.
-- Converting body velocities into wheel velocities.
-- Coordinating the simultaneous movement of multiple robots towards their respective goals.
-
-This project provides practical exposure to the integration of computer vision, coordinate transformations, and motion control in autonomous robotic systems.
-
-**Technologies:** Python, ROS 2 Humble, OpenCV, Gazebo Classic, PID Control.
-
-**Research Direction:** Robot perception, autonomous navigation, and coordinated multi-robot control.
-
-**Repository:** [Hola The Explorer – e-Yantra](https://github.com/plsh-jade/eyrc-HolaTheExplorer)
-
-**Results / Evaluation:** _To be added._
-
 ---
 
 ## 5. IndustrialAI – AI-Powered Industrial Monitoring Platform
